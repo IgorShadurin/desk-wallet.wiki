@@ -10,10 +10,17 @@ The appearance of the wallet and functionality will be taken from the web-wallet
 # Roadmap
 
 A. Create a new NAS wallet - up to 3 days
+
 B. Send a transaction - up to 3 days
+
 C. Offline signature support - up to 3 days
+
 D. View wallets information - up to 3-5 days
+
 E. View transaction information - up to 3-5 days
+
 F. Deploy/invoke smart contracts - up to 5 days
+
 G. Switch networks - up to 3 days
+
 H. Manage local blocks - ???
