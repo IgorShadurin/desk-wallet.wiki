@@ -28,4 +28,4 @@ F. Deploy/invoke smart contracts - up to 5 days
 
 G. Switch networks - up to 3 days
 
-H. Manage local blocks - ???
+H. Manage local blocks - up to 5 days
